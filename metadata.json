@@ -1,0 +1,8 @@
+{
+    "name": "MedCore Pro - Hospital Management System",
+    "description": "A comprehensive role-based hospital management system featuring admin approval workflows, role-specific dashboards for doctors, nurses, clinicians, and patients, real-time-like chat, and AI-assisted medical insights.",
+    "requestFramePermissions": [
+      "camera",
+      "microphone"
+    ]
+  }
